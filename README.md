@@ -1,1 +1,1 @@
-# EUREKA-SERVER
+# Eureka Server

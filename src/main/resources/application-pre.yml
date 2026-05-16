@@ -1,0 +1,9 @@
+spring:
+  config:
+    activate:
+      on-profile: pre
+
+eureka:
+  instance:
+    hostname: localhost
+
